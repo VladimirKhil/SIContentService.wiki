@@ -9,7 +9,7 @@ To play a custom game package with SIGame server you should provide a PackageInf
 * **type**: should be equal to "Content" (0)
 * **uri**: package URI relative to SIContent service
 * **contentServiceUri**: SIContent service public uri
-* * secret: "admin" user password for accessing sensitive package data from SIContent service
+* **secret**: "admin" user password for accessing sensitive package data from SIContent service
 
 Game server would request package data through **GET {contentServiceUri}{uri}{resourceUri}** requests. Following resource uris should be supported:
 
